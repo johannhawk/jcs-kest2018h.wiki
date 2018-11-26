@@ -20,3 +20,14 @@ g0/1
 #### SV edge
 #### HF edge
 #### HV edge
+
+/26
+skolastofur /25
+skrifstofur /24
+
+10.10.1.0 skr1/SV stofa
+10.10.2.0 skr2/V Stofa
+10.10.3.0 skr3/HF stofa
+10.10.4.0 skr4/HV stofa
+10.10.5.0 sko1
+10.10.5.128 sko2
