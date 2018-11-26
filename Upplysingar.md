@@ -1,7 +1,10 @@
 IP tolur
 
-#### V main? 
 10.10.0.0/16
+
+
+#### V main? 
+g0/1 
 
 #### SV internal
 
