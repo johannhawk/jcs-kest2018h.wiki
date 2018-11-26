@@ -25,9 +25,32 @@ g0/1
 skolastofur /25
 skrifstofur /24
 
-10.10.1.0 skr1/SV stofa
-10.10.2.0 skr2/V Stofa
-10.10.3.0 skr3/HF stofa
-10.10.4.0 skr4/HV stofa
-10.10.5.0 sko1
-10.10.5.128 sko2
+10.10.1.0 skr1|SV stofa PC
+10.10.2.0 skr2|V Stofa PC
+10.10.3.0 skr3|HF stofa PC
+10.10.4.0 skr4|HV stofa PC
+
+10.10.5.0 sko1|V PC 111
+10.10.5.128 sko2|V PC 112
+10.10.6.0 sko3|V PC 121
+10.10.6.128 sko4|V PC 122
+10.10.7.0 sko5|V PC 211
+10.10.7.128 sko6|V PC 212
+10.10.8.0 sko7
+10.10.8.128 sko8
+10.10.9.0 sko9
+10.10.9.128 sko10
+10.10.10.0 sko11
+10.10.10.128 sko12
+10.10.11.0 sko13|HF 11
+10.10.11.128 sko14|HF 12
+10.10.12.0 sko15|HF 21
+10.10.12.128 sko16|HF 22
+10.10.13.0 sko17|HF 31
+10.10.13.128 sko18|HF 32
+10.10.14.0 sko19|HV 11
+10.10.14.128 sko20|HV 12
+10.10.15.0 sko21|HV 13
+10.10.15.128 sko22|HV 14
+10.10.16.0 sko23|HV 15
+10.10.16.128 sko24|HV 16
