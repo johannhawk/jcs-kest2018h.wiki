@@ -10,3 +10,8 @@ Byrjad ad plana IP tolur
 29.11.2018
 
 Ymislegar VLAN uppsetningar a hafnafjord og hateigsveg
+Gerdi subinterfaces a hateigsveg
+
+01.12.2018
+
+Fleiri VLAN uppsetningar a vorduskola, klaradi subinterfacing at hafnadfjord.
