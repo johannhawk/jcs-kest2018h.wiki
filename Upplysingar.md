@@ -19,7 +19,7 @@ g0/1
 
 #### SV edge
 #### HF edge
-#### HV edge
+#### HT edge
 
 /26
 skolastofur /25
@@ -28,7 +28,7 @@ skrifstofur /24
 `10.10.1.0 skr1|SV stofa PC`
 `10.10.2.0 skr2|V Stofa PC`
 `10.10.3.0 skr3|HF stofa PC`
-`10.10.4.0 skr4|HV stofa PC`
+`10.10.4.0 skr4|HT stofa PC`
 
 `10.10.5.0 sko1|V PC 111`
 `10.10.5.128 sko2|V PC 112`
