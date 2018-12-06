@@ -19,3 +19,9 @@ Fleiri VLAN uppsetningar a vorduskola, klaradi subinterfacing at hafnadfjord.
 03.12.2018
 
 Meiri VLAN uppsetning sem eg missti af, setti in management tolvu, klaradi subinterface a vorduskola, byrjadi sma a internal kerfid a adalbyggingu.
+
+06.12.2018
+
+Setti upp subinterface fyrir skrifstofur.
+
+Lagadi subinterface villur
