@@ -31,3 +31,5 @@ Náði að byrja að tengja routerin, né ekki ad tengja V-main við SV internal
 Ég held ég er að gera management VLAN rétt
 
 Gerði port security skipanir á V distribution til að sanna að ég get gert það.
+
+Reyndi að setja upp DHCP á SV internal, ekki viss hvort það er gert rétt.
