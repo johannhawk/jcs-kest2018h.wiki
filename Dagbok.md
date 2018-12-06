@@ -29,3 +29,5 @@ Lagadi subinterface villur tengd deilt subinterface tölur.
 Náði að byrja að tengja routerin, né ekki ad tengja V-main við SV internal eða ná að kveikja þau, líklega vitlausar snúrur.
 
 Ég held ég er að gera management VLAN rétt
+
+Gerði port security skipanir á V distribution til að sanna að ég get gert það.
