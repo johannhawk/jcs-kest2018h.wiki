@@ -32,4 +32,4 @@ Náði að byrja að tengja routerin, né ekki ad tengja V-main við SV internal
 
 Gerði port security skipanir á V distribution til að sanna að ég get gert það.
 
-Reyndi að setja upp DHCP á SV internal, ekki viss hvort það er gert rétt.
+Reyndi að setja upp DHCP á SV internal, tölvunar ná ekki samband við það.
