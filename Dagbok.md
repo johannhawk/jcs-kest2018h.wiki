@@ -24,4 +24,4 @@ Meiri VLAN uppsetning sem eg missti af, setti in management tolvu, klaradi subin
 
 Setti upp subinterface fyrir skrifstofur.
 
-Lagadi subinterface villur
+Lagadi subinterface villur tengd deilt subinterface tölur.
