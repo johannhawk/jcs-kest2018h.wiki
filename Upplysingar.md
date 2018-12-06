@@ -62,6 +62,9 @@ router IP
 10.10.100.4/30 SV int - SV Edge  .5 og 6
 10.10.100.8/30 SV edge - HF edge I .9 og .10
 10.10.100.12/30 SV edge - HF edge II .13 og .14
+10.10.100.16/30 SV edge - HT edge I .17 og .18
+10.10.100.20/30 SV edge - HT edge II .21 og .22
+10.10.101.0/24 SV edge - internet .1 og .2
 
 management
 /24 -> 4 * /26
