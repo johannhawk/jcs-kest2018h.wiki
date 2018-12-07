@@ -39,3 +39,5 @@ Reyndi að setja upp DHCP á SV internal, tölvunar ná ekki samband við það.
 Gerði copy running-config á V main svo ég týni engu þegar ég slekk á því og set in réttu pluggin.
 
 Lagadi tenginguna milli V main og SV internal
+
+Setti in RIPv2 á V main, SV internal, og SV edge
