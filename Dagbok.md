@@ -37,3 +37,5 @@ Reyndi að setja upp DHCP á SV internal, tölvunar ná ekki samband við það.
 07.12.2018
 
 Gerði copy running-config á V main svo ég týni engu þegar ég slekk á því og set in réttu pluggin.
+
+Lagadi tenginguna milli V main og SV internal
