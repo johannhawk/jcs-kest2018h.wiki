@@ -42,4 +42,4 @@ Lagadi tenginguna milli V main og SV internal
 
 Setti in RIPv2 á V main, SV internal, og SV edge
 
-Fiktaði í DNS server til að klára meira í DHCP þótt að tölvunar ná ekki samband
+Fiktaði í DNS server til að reyna gera meira í DHCP
