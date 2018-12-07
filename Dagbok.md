@@ -33,3 +33,7 @@ Náði að byrja að tengja routerin, né ekki ad tengja V-main við SV internal
 Gerði port security skipanir á V distribution til að sanna að ég get gert það.
 
 Reyndi að setja upp DHCP á SV internal, tölvunar ná ekki samband við það.
+
+07.12.2018
+
+Gerði copy running-config á V main svo ég týni engu þegar ég slekk á því og set in réttu pluggin.
